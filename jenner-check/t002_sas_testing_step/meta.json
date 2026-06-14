@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_sas_testing_step",
+  "source_file": "SAS_Testing.sas",
+  "source_blob_sha": "0b5264b6f7242a2ae265b2660ca2e1b23f9d5061",
+  "source_commit": "0809d8aed9bbb922baa1307912d07f2d724667f5",
+  "tier": "real_data",
+  "notes": "Their SAS_Testing.sas leading DATA step ('Check that SAS can execute a simple step') run verbatim. data _null_ is a deliberate no-op (0 rows/0 cols); the clean status=ok/exit_code=0 run is the result. PROC SETINIT from the same file omitted (env/license-introspection proc, no data output)."
+}

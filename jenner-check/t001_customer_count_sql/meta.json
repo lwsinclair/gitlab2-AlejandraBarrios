@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_customer_count_sql",
+  "source_file": "Customer_Count.sql",
+  "source_blob_sha": "927a602fd194c5dc7528394c41caa80a46f0b5f3",
+  "source_commit": "0809d8aed9bbb922baa1307912d07f2d724667f5",
+  "tier": "mock_data",
+  "notes": "Their Customer_Count.sql (select count(GENDER) from customers) run as PROC SQL against a 10-row mock 'customers' table supplying the GENDER column the query reads. Output is the count (10)."
+}

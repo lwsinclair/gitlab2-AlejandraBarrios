@@ -1,0 +1,12 @@
+{
+  "_captured_at": "2026-06-14T11:53:48Z",
+  "_captured_run_id": "r_019ec5fac3cd7822ac1f5c7409681791",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: DATA _null_",
+    "NOTE: Wrote _null_ (0 rows, 0 columns)."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}
